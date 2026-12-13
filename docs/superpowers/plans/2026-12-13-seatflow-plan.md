@@ -10,6 +10,8 @@
 
 **参考 SPEC：** `docs/superpowers/specs/2026-12-13-seatflow-design.md`
 
+**接手指南：** `docs/STATUS.md`（新会话先读进度与环境速查）
+
 ## Global Constraints
 
 - **构建环境**：`export JAVA_HOME=/Users/pp/Library/Java/JavaVirtualMachines/azul-17.0.20.1/Contents/Home`，使用机器 `mvn`（3.9.11），禁止引入 `mvnw`/`.mvn/`。

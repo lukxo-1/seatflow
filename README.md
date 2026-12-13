@@ -10,7 +10,9 @@
 ## 文档
 
 - [项目边界与铁律](PROJECT.md)
+- [开发进度（新会话先读）](docs/STATUS.md)
 - [设计 SPEC](docs/superpowers/specs/2026-12-13-seatflow-design.md)
+- [实施计划 PLAN](docs/superpowers/plans/2026-12-13-seatflow-plan.md)
 
 ## 本地环境
 
